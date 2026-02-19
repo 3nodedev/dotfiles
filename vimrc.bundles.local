@@ -1,7 +1,4 @@
-Bundle 'myusuf3/numbers.vim'
-Bundle 'juvenn/mustache.vim'
 Bundle 'mustache/vim-mustache-handlebars'
-Bundle 'jamescarr/snipmate-nodejs'
 Bundle 'editorconfig/editorconfig-vim'
 Bundle 'martintreurnicht/vim-gradle'
 Bundle 'matze/vim-move'
@@ -13,4 +10,3 @@ Bundle 'airblade/vim-gitgutter'
 
 UnBundle 'bling/vim-bufferline'
 UnBundle 'honza/vim-snippets'
-UnBundle 'myusuf3/numbers.vim'

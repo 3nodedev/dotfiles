@@ -1,4 +1,4 @@
-" no backups "
+" no backups
 set wrap
 set nobackup
 set nowritebackup
@@ -16,7 +16,7 @@ set softtabstop=2
 set nospell
 " set colorcolumn=80
 
-" specifically for java 4 tab spaces (for Grisha)
+" Java indentation
 filetype on
 
 autocmd BufNewFile,BufRead *.java set filetype=java
@@ -38,19 +38,6 @@ let g:indent_guides_enable_on_vim_startup = 0"
 " Ignore case in searches
 set ignorecase
 
-" Remove trailing spaces
-" function TrimWhiteSpace()
-"   %s/\*$//
-"   ''
-" :endfunction
-
-" set list listchars=tab:Â»Â·,trail:Â·
-
-" map <leader>= :call TrimWhiteSpace()<CR>
-" map! <leader>= :call TrimWhiteSpace()<CR>
-
-" autocmd BufWritePre * :%s/\s\+$//e
-
 " turn off folding
 set nofoldenable
 let g:DisableAutoPHPFolding=1
@@ -60,10 +47,6 @@ let g:spf13_keep_trailing_whitespace=1
 let g:tmux_navigator_save_on_switch = 1
 
 set guifont=Inconsolata\ for\ Powerline\ Medium\ 16
-
-" USS dev sync
-
-" autocmd BufWritePost * execute "!/Users/bs/Documents/Telus/tc-in-box/data/source/uss-local-environment/plugins/vim-plugin/uss-sync.py %:p /Users/bs/Documents/Telus/tc-in-box/data/source/uss-local-environment/ > /dev/null 2>&1"
 
 inoremap <Esc>Oq 1
 inoremap <Esc>Or 2
